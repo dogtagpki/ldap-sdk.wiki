@@ -1,1 +1,2 @@
+* link:Configuring-Test-Repository[Configuring Test Repository]
 * link:Configuring-Test-Matrix[Configuring Test Matrix]

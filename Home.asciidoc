@@ -1,2 +1,8 @@
+= Issues =
+
+* link:https://pagure.io/ldapjdk/issues[LDAPJDK Issues]
+
+= Testing =
+
 * link:Configuring-Test-Matrix[Configuring Test Matrix]
 * link:Configuring-Test-Repository[Configuring Test Repository]

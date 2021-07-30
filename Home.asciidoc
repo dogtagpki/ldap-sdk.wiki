@@ -1,6 +1,6 @@
 = Issues =
 
-* link:https://pagure.io/ldapjdk/issues[LDAPJDK Issues]
+* link:https://pagure.io/ldapjdk/issues[LDAPJDK Issues] on Pagure
 
 = Testing =
 

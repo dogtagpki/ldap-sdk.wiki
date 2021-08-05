@@ -1,0 +1,3 @@
+= Repositories =
+
+* link:https://dev.azure.com/dogtagpki/ldap-sdk[Azure DevOps]

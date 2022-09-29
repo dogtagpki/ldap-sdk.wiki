@@ -1,3 +1,7 @@
+= Documentation =
+
+* link:Programming-Guide[Programming Guide]
+
 = Issues =
 
 * link:https://pagure.io/ldapjdk/issues[LDAPJDK Issues] on Pagure

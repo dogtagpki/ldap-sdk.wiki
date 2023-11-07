@@ -18,9 +18,9 @@ $ $ jar tvf /usr/share/java/ldapjdk/ldapjdk.jar | grep ErrorCodes
 
 = Translation Status =
 
-Unfortunately these translations are no longer actively maintained and may contain errors so might be removed in the future.
+Unfortunately these translations are no longer actively maintained and may contain errors so they might be removed in the future.
 
-If the current translation is causing a problem at runtime, here are some options:
+If the current translation is broken and causing a problem at runtime, here are some options:
 
 * update the translation
 * remove the translation

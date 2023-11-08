@@ -1,1 +1,1 @@
-* link:Updating-Translation-Files[Updating Translation Files]
+* link:Translations[Translations]

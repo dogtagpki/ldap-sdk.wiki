@@ -9,7 +9,7 @@ Currently LDAP SDK provides translations for standard LDAP error messages for th
 The translations are stored in link:https://github.com/dogtagpki/ldap-sdk/tree/master/java-sdk/ldapjdk/src/main/resources/netscape/ldap/errors[property files] and packaged into `ldapjdk.jar`:
 
 ----
-$ $ jar tvf /usr/share/java/ldapjdk/ldapjdk.jar | grep ErrorCodes
+$ jar tvf /usr/share/java/ldapjdk/ldapjdk.jar | grep ErrorCodes
   1364 Mon Oct 23 23:32:00 CDT 2023 netscape/ldap/errors/ErrorCodes.props
   1808 Mon Oct 23 23:32:00 CDT 2023 netscape/ldap/errors/ErrorCodes_de.props
   1591 Mon Oct 23 23:32:00 CDT 2023 netscape/ldap/errors/ErrorCodes_fr.props
